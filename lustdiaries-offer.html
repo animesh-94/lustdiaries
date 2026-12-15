@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="robots"
+      content="noindex, nofollow, noarchive, nosnippet, noimageindex"
+    />
+    <title>LustDiaries — Get 100 Pills Free On Every Order</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background-color: #fdfbfe;
+        color: #1f1a24;
+        font-family: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+        overflow-x: hidden;
+      }
+
+      .ld-page {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Header */
+      .ld-header {
+        position: sticky;
+        top: 0;
+        z-index: 80;
+        width: 100%;
+        background: rgba(253, 251, 254, 0.94);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid rgba(231, 218, 241, 0.75);
+      }
+
+      .ld-header-inner {
+        max-width: 1152px;
+        margin: 0 auto;
+        height: 68px;
+        padding: 0 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .ld-brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+
+      .ld-brand-text {
+        font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+        font-size: 1.4rem;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+        color: #5b157a;
+      }
+
+      .ld-nav {
+        display: none;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .ld-nav a {
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: #1f1a24;
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+
+      .ld-nav a:hover {
+        color: #5d177e;
+      }
+
+      .ld-mobile-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        border: 1px solid #e4d7ee;
+        background: #ffffff;
+        color: #431059;
+        cursor: pointer;
+      }
+
+      .ld-mobile-drawer {
+        display: none;
+        background: #fdfbfe;
+        border-bottom: 1px solid #e4d7ee;
+        padding: 12px 20px 18px;
+      }
+
+      .ld-mobile-drawer.is-open {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .ld-mobile-drawer a {
+        padding: 10px 12px;
+        border-radius: 10px;
+        text-decoration: none;
+        color: #1f1a24;
+        font-weight: 500;
+        font-size: 0.95rem;
+      }
+
+      .ld-mobile-drawer a:hover {
+        background: #f3ecf9;
+        color: #5d177e;
+      }
+
+      @media (min-width: 768px) {
+        .ld-nav {
+          display: flex;
+        }
+        .ld-mobile-btn,
+        .ld-mobile-drawer {
+          display: none !important;
+        }
+      }
+
+      /* Hero Offer Section */
+      .ld-offer-hero {
+        position: relative;
+        flex: 1;
+        display: flex;
+        align-items: center;
+        overflow: hidden;
+        background: linear-gradient(180deg, #f4fbf6 0%, #f2f7ff 55%, #eef4ff 100%);
+        padding: 52px 16px;
+      }
+
+      .ld-leaf-left,
+      .ld-leaf-right {
+        position: absolute;
+        top: 0;
+        height: 100%;
+        width: 112px;
+        opacity: 0.45;
+        pointer-events: none;
+        user-select: none;
+      }
+
+      .ld-leaf-left {
+        left: 0;
+      }
+
+      .ld-leaf-right {
+        right: 0;
+      }
+
+      @media (min-width: 640px) {
+        .ld-offer-hero {
+          padding: 68px 32px;
+        }
+        .ld-leaf-left,
+        .ld-leaf-right {
+          width: 220px;
+          opacity: 0.85;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .ld-offer-hero {
+          padding: 80px 32px;
+        }
+        .ld-leaf-left,
+        .ld-leaf-right {
+          width: 310px;
+        }
+      }
+
+      .ld-offer-container {
+        position: relative;
+        z-index: 10;
+        width: 100%;
+        max-width: 1024px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .ld-eyebrow {
+        margin: 0;
+        font-size: 0.7rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.2em;
+        color: #394150;
+      }
+
+      .ld-title {
+        margin: 12px 0 0;
+        font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+        font-size: 2rem;
+        font-weight: 800;
+        line-height: 1.12;
+        letter-spacing: -0.025em;
+        color: #121826;
+      }
+
+      .ld-title-accent {
+        color: #168a1e;
+      }
+
+      @media (min-width: 640px) {
+        .ld-eyebrow {
+          font-size: 0.75rem;
+          letter-spacing: 0.22em;
+        }
+        .ld-title {
+          font-size: 3rem;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .ld-title {
+          font-size: 3.5rem;
+        }
+      }
+
+      /* 4 Trust Cards */
+      .ld-trust-grid {
+        max-width: 896px;
+        margin: 30px auto 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      @media (min-width: 640px) {
+        .ld-trust-grid {
+          margin-top: 36px;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 14px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .ld-trust-grid {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+      }
+
+      .ld-trust-card {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px 16px;
+        border-radius: 12px;
+        border: 1px solid #dcefe0;
+        background: #eef8f0;
+        box-shadow: 0 6px 18px -10px rgba(16, 24, 40, 0.12);
+        transition: transform 0.25s ease;
+        text-align: left;
+      }
+
+      .ld-trust-card:hover {
+        transform: translateY(-2px);
+      }
+
+      .ld-trust-card.is-blue {
+        background: #eef4fe;
+        border-color: #dce7fa;
+      }
+
+      .ld-trust-icon {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+        border-radius: 9999px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #d5f0da;
+        color: #15803d;
+      }
+
+      .ld-trust-card.is-blue .ld-trust-icon {
+        background: #d9e7fd;
+        color: #2563eb;
+      }
+
+      .ld-trust-title {
+        font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+        font-size: 0.94rem;
+        font-weight: 700;
+        line-height: 1.25;
+        color: #1a202c;
+      }
+
+      .ld-trust-sub {
+        font-size: 0.86rem;
+        font-weight: 600;
+        line-height: 1.25;
+        color: #2d3748;
+      }
+
+      /* Primary CTA */
+      .ld-cta-wrap {
+        margin-top: 30px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .ld-cta-btn {
+        position: relative;
+        overflow: hidden;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+        padding: 15px 24px;
+        border-radius: 12px;
+        background: linear-gradient(90deg, #168a1e 0%, #117318 100%);
+        color: #ffffff;
+        font-size: 1rem;
+        font-weight: 700;
+        text-decoration: none;
+        box-shadow: 0 14px 30px -8px rgba(22, 138, 30, 0.5);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+
+      .ld-cta-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 20px 36px -8px rgba(22, 138, 30, 0.62);
+      }
+
+      .ld-cta-btn::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        width: 45%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.24),
+          transparent
+        );
+        transform: translateX(-120%) skewX(-18deg);
+        pointer-events: none;
+      }
+
+      .ld-cta-btn:hover::after {
+        animation: ld-shimmer 0.85s ease-out forwards;
+      }
+
+      @media (min-width: 640px) {
+        .ld-cta-btn {
+          width: auto;
+          padding: 16px 32px;
+          font-size: 1.03rem;
+        }
+      }
+
+      /* Safe Checkout Box */
+      .ld-checkout-wrap {
+        width: 100%;
+        max-width: 540px;
+        margin: 34px auto 0;
+      }
+
+      .ld-checkout-pill {
+        position: relative;
+        z-index: 10;
+        width: fit-content;
+        margin: 0 auto -14px;
+        padding: 4px 18px;
+        border-radius: 9999px;
+        background: #5a5fa8;
+        color: #ffffff;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.025em;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      }
+
+      .ld-checkout-pill span {
+        color: #45ec87;
+      }
+
+      .ld-checkout-box {
+        border: 2px solid #5a5fa8;
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.96);
+        padding: 24px 14px 16px;
+        box-shadow: 0 14px 34px -16px rgba(67, 74, 160, 0.28);
+      }
+
+      .ld-badges-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+      }
+
+      @media (min-width: 640px) {
+        .ld-checkout-box {
+          padding: 24px 24px 16px;
+        }
+        .ld-badges-row {
+          gap: 12px;
+        }
+      }
+
+      .ld-seal {
+        width: 46px;
+        height: 46px;
+        border-radius: 9999px;
+        border: 2px dashed #d99b07;
+        background: linear-gradient(180deg, #fde047 0%, #eab308 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: #1f1a06;
+        flex-shrink: 0;
+      }
+
+      .ld-badge {
+        height: 38px;
+        padding: 0 10px;
+        border-radius: 8px;
+        border: 1px solid #e5e7eb;
+        background: #ffffff;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .ld-badge-mc {
+        background: #0f2460;
+        border-color: rgba(30, 58, 138, 0.25);
+        padding: 0 10px;
+      }
+
+      /* Footer */
+      .ld-footer {
+        background: #2d0a40;
+        color: #ffffff;
+        padding: 32px 20px;
+      }
+
+      .ld-footer-inner {
+        max-width: 1152px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .ld-footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 24px;
+        font-size: 0.875rem;
+      }
+
+      .ld-footer-links a {
+        color: rgba(255, 255, 255, 0.9);
+        text-decoration: none;
+        transition: color 0.2s ease;
+      }
+
+      .ld-footer-links a:hover {
+        color: #dfb9f5;
+      }
+
+      .ld-socials {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .ld-social-btn {
+        width: 32px;
+        height: 32px;
+        border-radius: 9999px;
+        background: #ffffff;
+        color: #2d0a40;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        transition: transform 0.2s ease;
+      }
+
+      .ld-social-btn:hover {
+        transform: translateY(-2px);
+      }
+
+      @media (min-width: 1024px) {
+        .ld-footer-inner {
+          flex-direction: row;
+          align-items: center;
+          justify-content: space-between;
+        }
+      }
+
+      @keyframes ld-shimmer {
+        0% {
+          transform: translateX(-120%) skewX(-18deg);
+        }
+        100% {
+          transform: translateX(220%) skewX(-18deg);
+        }
+      }
+
+      @keyframes ld-fade-up {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .ld-anim {
+        animation: ld-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .ld-anim {
+          animation: none;
+        }
+        .ld-cta-btn:hover::after {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="ld-page">
+      <!-- Navbar -->
+      <header class="ld-header">
+        <div class="ld-header-inner">
+          <a href="/" class="ld-brand">
+            <svg
+              viewBox="0 0 40 36"
+              width="34"
+              height="30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 32.5C20 32.5 5.5 23.2 5.5 12.6C5.5 7.7 9.3 4 14 4C16.8 4 19.2 5.4 20.6 7.5C22 5.4 24.4 4 27.2 4C31.9 4 35.7 7.7 35.7 12.6C35.7 23.2 20 32.5 20 32.5Z"
+                stroke="#6A1B8E"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M20 26.8C20 26.8 11.2 20.4 11.2 13.7C11.2 10.9 13.4 8.8 16.1 8.8C17.8 8.8 19.3 9.7 20 11C20.7 9.7 22.2 8.8 23.9 8.8C26.6 8.8 28.8 10.9 28.8 13.7C28.8 20.4 20 26.8 20 26.8Z"
+                stroke="#9E4BC7"
+                stroke-width="2.1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="ld-brand-text">LustDiaries</span>
+          </a>
+
+          <nav class="ld-nav" aria-label="Primary Navigation">
+            <a href="/about">About Us</a>
+            <a href="/faq">FAQ</a>
+            <a href="/contact">Contact Us</a>
+          </nav>
+
+          <button
+            type="button"
+            class="ld-mobile-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            onclick="const d=document.getElementById('ld-drawer');const o=d.classList.toggle('is-open');this.setAttribute('aria-expanded',String(o));"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <line x1="4" x2="20" y1="6" y2="6" />
+              <line x1="4" x2="20" y1="12" y2="12" />
+              <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+
+        <div id="ld-drawer" class="ld-mobile-drawer">
+          <a href="/">Home</a>
+          <a href="/about">About Us</a>
+          <a href="/faq">FAQ</a>
+          <a href="/contact">Contact Us</a>
+        </div>
+      </header>
+
+      <!-- Hero Section Only -->
+      <main class="ld-offer-hero">
+        <svg
+          viewBox="0 0 340 620"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          class="ld-leaf-left"
+          aria-hidden="true"
+        >
+          <path
+            d="M-30 20C95 35 190 120 205 245C105 235 15 175 -30 20Z"
+            fill="url(#wp-leaf-l1)"
+          />
+          <path
+            d="M-40 165C60 190 140 270 150 385C65 370 -10 295 -40 165Z"
+            fill="url(#wp-leaf-l2)"
+          />
+          <path
+            d="M-20 340C115 360 220 450 235 585C120 570 15 495 -20 340Z"
+            fill="url(#wp-leaf-l3)"
+          />
+          <defs>
+            <linearGradient id="wp-leaf-l1" x1="-20" y1="20" x2="200" y2="240" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5BB957" stop-opacity="0.68" />
+              <stop offset="100%" stop-color="#CBEAD0" stop-opacity="0.18" />
+            </linearGradient>
+            <linearGradient id="wp-leaf-l2" x1="-40" y1="170" x2="150" y2="380" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#77C971" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#E1F5E4" stop-opacity="0.1" />
+            </linearGradient>
+            <linearGradient id="wp-leaf-l3" x1="-20" y1="340" x2="230" y2="580" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#65BE60" stop-opacity="0.52" />
+              <stop offset="100%" stop-color="#D7F0DA" stop-opacity="0.14" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <svg
+          viewBox="0 0 340 620"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          class="ld-leaf-right"
+          aria-hidden="true"
+        >
+          <path
+            d="M370 30C245 45 150 130 135 255C235 245 325 185 370 30Z"
+            fill="url(#wp-leaf-r1)"
+          />
+          <path
+            d="M380 185C280 210 200 290 190 405C275 390 350 315 380 185Z"
+            fill="url(#wp-leaf-r2)"
+          />
+          <path
+            d="M360 355C225 375 120 465 105 595C220 580 325 505 360 355Z"
+            fill="url(#wp-leaf-r3)"
+          />
+          <defs>
+            <linearGradient id="wp-leaf-r1" x1="370" y1="30" x2="135" y2="255" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5BB957" stop-opacity="0.68" />
+              <stop offset="100%" stop-color="#CBEAD0" stop-opacity="0.18" />
+            </linearGradient>
+            <linearGradient id="wp-leaf-r2" x1="380" y1="185" x2="190" y2="405" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#77C971" stop-opacity="0.45" />
+              <stop offset="100%" stop-color="#E1F5E4" stop-opacity="0.1" />
+            </linearGradient>
+            <linearGradient id="wp-leaf-r3" x1="360" y1="355" x2="105" y2="595" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#65BE60" stop-opacity="0.52" />
+              <stop offset="100%" stop-color="#D7F0DA" stop-opacity="0.14" />
+            </linearGradient>
+          </defs>
+        </svg>
+
+        <div class="ld-offer-container">
+          <p class="ld-eyebrow ld-anim">Wellness For A Brighter You</p>
+
+          <h1 class="ld-title ld-anim" style="animation-delay: 0.08s">
+            Get <span class="ld-title-accent">100 Pills Free</span><br />
+            On Every Order
+          </h1>
+
+          <!-- 4 Responsive Trust Cards -->
+          <div class="ld-trust-grid ld-anim" style="animation-delay: 0.16s">
+            <div class="ld-trust-card">
+              <span class="ld-trust-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                  <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+              </span>
+              <div>
+                <div class="ld-trust-title">Premium</div>
+                <div class="ld-trust-sub">Quality</div>
+              </div>
+            </div>
+
+            <div class="ld-trust-card is-blue">
+              <span class="ld-trust-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" />
+                  <path d="M15 18H9" />
+                  <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" />
+                  <circle cx="17" cy="18" r="2" />
+                  <circle cx="7" cy="18" r="2" />
+                </svg>
+              </span>
+              <div>
+                <div class="ld-trust-title">Domestic</div>
+                <div class="ld-trust-sub">Shipment</div>
+              </div>
+            </div>
+
+            <div class="ld-trust-card">
+              <span class="ld-trust-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <div>
+                <div class="ld-trust-title">Your Privacy</div>
+                <div class="ld-trust-sub">Our Priority</div>
+              </div>
+            </div>
+
+            <div class="ld-trust-card is-blue">
+              <span class="ld-trust-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+                </svg>
+              </span>
+              <div>
+                <div class="ld-trust-title">24/7</div>
+                <div class="ld-trust-sub">Customer Support</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Primary CTA Button redirecting to staminexa.com -->
+          <div class="ld-cta-wrap ld-anim" style="animation-delay: 0.24s">
+            <a href="https://staminexa.com/" class="ld-cta-btn">
+              <span>Click here to Buy Products</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Guaranteed SAFE Checkout Box -->
+          <div class="ld-checkout-wrap ld-anim" style="animation-delay: 0.3s">
+            <div class="ld-checkout-pill">
+              Guaranteed <span>SAFE</span> Checkout
+            </div>
+            <div class="ld-checkout-box">
+              <div class="ld-badges-row">
+                <div class="ld-seal">
+                  <span style="font-size: 9px; font-weight: 900; line-height: 1">100%</span>
+                  <span style="font-size: 6px; font-weight: 800; text-transform: uppercase">Guaranteed</span>
+                </div>
+
+                <div class="ld-badge">
+                  <span style="width: 18px; height: 22px; border-radius: 0 0 6px 6px; background: #c8102e; color: #fff; font-size: 9px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center">M</span>
+                  <div style="line-height: 1; text-align: left">
+                    <div style="font-size: 9.5px; font-weight: 800; color: #111827">McAfee</div>
+                    <div style="font-size: 7.5px; font-weight: 700; color: #4b5563">SECURE</div>
+                  </div>
+                </div>
+
+                <div class="ld-badge">
+                  <span style="width: 18px; height: 22px; border-radius: 4px; background: #7ab55c; color: #fff; font-size: 10px; font-weight: 900; display: inline-flex; align-items: center; justify-content: center">S</span>
+                  <div style="line-height: 1; text-align: left">
+                    <div style="font-size: 9.5px; font-weight: 800; color: #111827">shopify</div>
+                    <div style="font-size: 7.5px; font-weight: 700; color: #4b5563">SECURE</div>
+                  </div>
+                </div>
+
+                <div class="ld-badge ld-badge-mc">
+                  <span style="width: 14px; height: 14px; border-radius: 9999px; background: #eb001b; display: inline-block"></span>
+                  <span style="width: 14px; height: 14px; border-radius: 9999px; background: #f79e1b; margin-left: -10px; display: inline-block"></span>
+                </div>
+
+                <div class="ld-badge">
+                  <span style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13px; font-weight: 900; font-style: italic; color: #1a1f71">VISA</span>
+                </div>
+
+                <div class="ld-badge">
+                  <span style="font-size: 9px; font-weight: 900; color: #111827">DISCOV<span style="color: #f97316">ER</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Footer -->
+      <footer class="ld-footer">
+        <div class="ld-footer-inner">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <svg viewBox="0 0 40 36" width="30" height="26" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20 32.5C20 32.5 5.5 23.2 5.5 12.6C5.5 7.7 9.3 4 14 4C16.8 4 19.2 5.4 20.6 7.5C22 5.4 24.4 4 27.2 4C31.9 4 35.7 7.7 35.7 12.6C35.7 23.2 20 32.5 20 32.5Z" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M20 26.8C20 26.8 11.2 20.4 11.2 13.7C11.2 10.9 13.4 8.8 16.1 8.8C17.8 8.8 19.3 9.7 20 11C20.7 9.7 22.2 8.8 23.9 8.8C26.6 8.8 28.8 10.9 28.8 13.7C28.8 20.4 20 26.8 20 26.8Z" stroke="#EBD8F7" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.25rem; font-weight: 800; color: #ffffff">LustDiaries</span>
+          </div>
+
+          <nav class="ld-footer-links" aria-label="Footer Navigation">
+            <a href="/about">About Us</a>
+            <a href="/faq">FAQ</a>
+            <a href="/contact">Contact Us</a>
+            <a href="/privacy-policy">Privacy Policy</a>
+            <a href="/terms">Terms &amp; Conditions</a>
+            <a href="/medical-disclaimer">Medical Disclaimer</a>
+          </nav>
+
+          <div class="ld-socials">
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer nofollow" aria-label="Facebook" class="ld-social-btn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 21v-8.2h2.7l.4-3.2h-3.1V7.6c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.5H7.7v3.2h2.7V21h3.1z" />
+              </svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer nofollow" aria-label="Twitter / X" class="ld-social-btn">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+                <path d="M22.162 5.656a8.384 8.384 0 0 1-2.402.658A4.196 4.196 0 0 0 21.6 4c-.82.488-1.719.83-2.656 1.015a4.182 4.182 0 0 0-7.126 3.814 11.874 11.874 0 0 1-8.62-4.37 4.168 4.168 0 0 0-.566 2.103c0 1.45.738 2.731 1.86 3.481a4.168 4.168 0 0 1-1.894-.523v.052a4.185 4.185 0 0 0 3.355 4.101 4.21 4.21 0 0 1-1.89.072A4.185 4.185 0 0 0 7.97 16.65a8.394 8.394 0 0 1-6.191 1.732 11.83 11.83 0 0 0 6.41 1.88c7.693 0 11.9-6.373 11.9-11.9 0-.18-.005-.362-.013-.54a8.496 8.496 0 0 0 2.087-2.165z" />
+              </svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer nofollow" aria-label="YouTube" class="ld-social-btn">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9C2 8.9 2 12 2 12s0 3.1.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.4-1.7.4-4.8.4-4.8s0-3.1-.4-4.8zM10 15.1V8.9l5.2 3.1L10 15.1z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
