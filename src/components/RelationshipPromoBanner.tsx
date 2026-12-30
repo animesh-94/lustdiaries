@@ -46,8 +46,8 @@ function LotusWellnessIcon({ className }: { className?: string }) {
 
 const MINI_TILES = [
   {
-    slug: "relationship-issues",
-    label: "Relationship Issues",
+    slug: "mens-health",
+    label: "Men's Health",
     icon: Heart,
   },
   {

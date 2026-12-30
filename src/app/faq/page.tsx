@@ -39,7 +39,7 @@ const FAQ_CATEGORIES: FaqCategory[] = [
       {
         question: "Why does the site feature curated wellness resource links?",
         answer:
-          "To keep our educational wellness guides free to read, LustDiaries partners with clearly labeled wellness resources and advertising slots covering sleep issues, stress relief, pain management, and relationships.",
+          "To keep our educational wellness guides free to read, LustDiaries partners with clearly labeled wellness resources and advertising slots covering men's health, sleep issues, stress relief, and pain management.",
       },
     ],
   },

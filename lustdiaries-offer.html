@@ -86,8 +86,92 @@
         transition: color 0.2s ease;
       }
 
-      .ld-nav a:hover {
+      .ld-nav a:hover,
+      .ld-menu-trigger:hover {
         color: #5d177e;
+      }
+
+      .ld-menu-wrap {
+        position: relative;
+      }
+
+      .ld-menu-trigger {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 0;
+        border: none;
+        background: transparent;
+        font-family: inherit;
+        font-size: 0.95rem;
+        font-weight: 500;
+        color: #1f1a24;
+        cursor: pointer;
+        transition: color 0.2s ease;
+      }
+
+      .ld-menu-trigger svg {
+        pointer-events: none;
+        transition: transform 0.2s ease;
+      }
+
+      .ld-menu-trigger[aria-expanded="true"] svg {
+        transform: rotate(180deg);
+        color: #5d177e;
+      }
+
+      .ld-dropdown {
+        display: none;
+        position: absolute;
+        right: 0;
+        top: calc(100% + 10px);
+        z-index: 95;
+        width: 240px;
+        padding: 8px;
+        border-radius: 16px;
+        border: 1px solid #e4d7ee;
+        background: #ffffff;
+        box-shadow: 0 18px 40px -14px rgba(45, 10, 64, 0.24);
+      }
+
+      .ld-dropdown.is-open {
+        display: block;
+      }
+
+      .ld-dropdown-label {
+        margin: 0;
+        padding: 6px 12px;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #7a6a89;
+      }
+
+      .ld-dropdown a {
+        display: block;
+        padding: 8px 12px;
+        border-radius: 10px;
+        font-size: 0.875rem;
+        font-weight: 500;
+        color: #1f1a24;
+        text-decoration: none;
+      }
+
+      .ld-dropdown a:hover {
+        background: #f3ecf9;
+        color: #5d177e;
+      }
+
+      .ld-dropdown-divider {
+        height: 1px;
+        margin: 6px 0;
+        background: #efe6f7;
+      }
+
+      .ld-dropdown a.is-muted {
+        font-size: 0.8rem;
+        color: #5c5366;
       }
 
       .ld-mobile-btn {
@@ -586,6 +670,41 @@
           </a>
 
           <nav class="ld-nav" aria-label="Primary Navigation">
+            <div class="ld-menu-wrap">
+              <button
+                type="button"
+                id="ld-menu-btn"
+                class="ld-menu-trigger"
+                aria-haspopup="menu"
+                aria-expanded="false"
+                aria-controls="ld-desktop-menu"
+              >
+                <span>Menu</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div id="ld-desktop-menu" class="ld-dropdown" role="menu">
+                <p class="ld-dropdown-label">Wellness Topics</p>
+                <a role="menuitem" href="https://staminexa.com/mens-health/">Men&apos;s Health</a>
+                <a role="menuitem" href="https://staminexa.com/sleeping-pills/">Sleep Issues</a>
+                <a role="menuitem" href="https://staminexa.com/smart-pills/">Stress &amp; Tension</a>
+                <a role="menuitem" href="https://staminexa.com/painkillers/">Pain Management</a>
+                <div class="ld-dropdown-divider"></div>
+                <a role="menuitem" class="is-muted" href="/terms">Terms &amp; Conditions</a>
+                <a role="menuitem" class="is-muted" href="/privacy-policy">Privacy Policy</a>
+              </div>
+            </div>
             <a href="/about">About Us</a>
             <a href="/faq">FAQ</a>
             <a href="/contact">Contact Us</a>
@@ -593,10 +712,11 @@
 
           <button
             type="button"
+            id="ld-mobile-btn"
             class="ld-mobile-btn"
             aria-label="Toggle navigation menu"
             aria-expanded="false"
-            onclick="const d=document.getElementById('ld-drawer');const o=d.classList.toggle('is-open');this.setAttribute('aria-expanded',String(o));"
+            aria-controls="ld-drawer"
           >
             <svg
               width="20"
@@ -607,6 +727,7 @@
               stroke-width="2"
               stroke-linecap="round"
               stroke-linejoin="round"
+              style="pointer-events: none"
               aria-hidden="true"
             >
               <line x1="4" x2="20" y1="6" y2="6" />
@@ -618,6 +739,10 @@
 
         <div id="ld-drawer" class="ld-mobile-drawer">
           <a href="/">Home</a>
+          <a href="https://staminexa.com/mens-health/">Men&apos;s Health</a>
+          <a href="https://staminexa.com/sleeping-pills/">Sleep Issues</a>
+          <a href="https://staminexa.com/smart-pills/">Stress &amp; Tension</a>
+          <a href="https://staminexa.com/painkillers/">Pain Management</a>
           <a href="/about">About Us</a>
           <a href="/faq">FAQ</a>
           <a href="/contact">Contact Us</a>
@@ -858,5 +983,58 @@
         </div>
       </footer>
     </div>
+
+    <script>
+      (function () {
+        var menuBtn = document.getElementById("ld-menu-btn");
+        var desktopMenu = document.getElementById("ld-desktop-menu");
+        var mobileBtn = document.getElementById("ld-mobile-btn");
+        var mobileDrawer = document.getElementById("ld-drawer");
+
+        function setDesktopMenu(open) {
+          if (!menuBtn || !desktopMenu) return;
+          desktopMenu.classList.toggle("is-open", open);
+          menuBtn.setAttribute("aria-expanded", String(open));
+        }
+
+        function setMobileMenu(open) {
+          if (!mobileBtn || !mobileDrawer) return;
+          mobileDrawer.classList.toggle("is-open", open);
+          mobileBtn.setAttribute("aria-expanded", String(open));
+        }
+
+        if (menuBtn && desktopMenu) {
+          menuBtn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            setDesktopMenu(!desktopMenu.classList.contains("is-open"));
+          });
+        }
+
+        if (mobileBtn && mobileDrawer) {
+          mobileBtn.addEventListener("click", function (e) {
+            e.stopPropagation();
+            setMobileMenu(!mobileDrawer.classList.contains("is-open"));
+          });
+        }
+
+        document.addEventListener("click", function (e) {
+          if (
+            desktopMenu &&
+            desktopMenu.classList.contains("is-open") &&
+            !desktopMenu.contains(e.target) &&
+            e.target !== menuBtn
+          ) {
+            setDesktopMenu(false);
+          }
+        });
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") {
+            setDesktopMenu(false);
+            setMobileMenu(false);
+          }
+        });
+      })();
+    </script>
   </body>
 </html>

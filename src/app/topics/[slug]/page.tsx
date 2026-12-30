@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, CheckCircle2, Clock, ShieldCheck } from "lucide-react";
-import { WELLNESS_TOPICS, getTopicBySlug, getTopicHref } from "@/data/topics";
+import { ALL_TOPIC_PAGES, WELLNESS_TOPICS, getTopicBySlug, getTopicHref } from "@/data/topics";
 import { AdSlot } from "@/components/AdSlot";
 import { TopicFaqAccordion } from "@/components/TopicFaqAccordion";
 import { FadeInUp } from "@/components/MotionPrimitives";
@@ -12,7 +12,7 @@ import { WellnessResourcesSidebar } from "@/components/WellnessResourcesSidebar"
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 
 export async function generateStaticParams() {
-  return WELLNESS_TOPICS.map((topic) => ({ slug: topic.slug }));
+  return ALL_TOPIC_PAGES.map((topic) => ({ slug: topic.slug }));
 }
 
 export async function generateMetadata({

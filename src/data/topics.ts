@@ -25,9 +25,10 @@ export interface WellnessTopic {
 }
 
 export const TOPIC_REDIRECT_URLS: Record<string, string> = {
-  "sleep-issues": "https://staminnite.com/sleeping-pills/",
-  "stress-and-tension": "https://staminnite.com/wakefulness/",
-  "pain-management": "https://staminnite.com/pain-killers/",
+  "mens-health": "https://staminexa.com/mens-health/",
+  "sleep-issues": "https://staminexa.com/sleeping-pills/",
+  "stress-and-tension": "https://staminexa.com/smart-pills/",
+  "pain-management": "https://staminexa.com/painkillers/",
 };
 
 export function getTopicHref(slug: string): string {
@@ -40,54 +41,49 @@ export function isExternalHref(href: string): boolean {
 
 export const WELLNESS_TOPICS: WellnessTopic[] = [
   {
-    slug: "relationship-issues",
-    title: "Relationship Issues",
-    shortTagline: "Strengthen communication, repair trust, and navigate rough patches with empathy.",
+    slug: "mens-health",
+    title: "Men's Health",
+    shortTagline: "Practical guidance on vitality, stamina, confidence, and everyday male wellness.",
     image: "/images/topic-relationship.jpg",
     imageAlt: "Couple sitting side by side looking at a golden sunset over calm ocean waves",
     readTime: "6 min read",
     summary:
-      "Every lasting relationship moves through seasons of distance, miscommunication, or external strain. Learning how to listen without defensiveness and repair after conflict turns friction into deeper understanding.",
+      "Supporting men's health goes beyond quick fixes—consistent sleep, cardiovascular fitness, stress management, and open communication all work together to strengthen daily energy and confidence.",
     keyTakeaways: [
-      "Healthy couples aren't conflict-free—they are skilled at repairing quickly after misunderstandings.",
-      "Speaking from personal feelings ('I feel...') keeps partners out of defensive cycles.",
-      "Small daily bids for attention matter more than rare grand gestures.",
+      "Cardiovascular health, restorative sleep, and stress balance directly support vitality and stamina.",
+      "Open, pressure-free communication improves confidence and emotional closeness.",
+      "Clinician-guided options and daily movement habits offer dependable, safe pathways forward.",
     ],
     sections: [
       {
-        heading: "Breaking Unhelpful Conflict Loops",
-        body: "When couples feel unheard, conversations quickly escalate into criticism or quiet withdrawal. Slowing the tempo helps both people feel safe enough to be honest.",
+        heading: "Foundations of Everyday Male Vitality",
+        body: "Physical stamina, focus, and hormonal balance depend on coordinated support across circulation, sleep cycles, and nervous-system recovery.",
         bullets: [
-          "Notice when heart rates spike and take a mutually agreed 20-minute reset break",
-          "Replace 'you always/never' generalizations with concrete, present-tense feelings",
-          "Listen to understand your partner's underlying need before crafting a rebuttal",
+          "Prioritize regular aerobic and strength movement to support healthy blood flow",
+          "Protect 7–8 hours of consistent, uninterrupted sleep each night",
+          "Address persistent fatigue or performance concerns confidentially with a clinician",
         ],
       },
       {
-        heading: "Rebuilding Daily Emotional Connection",
-        body: "Trust and warmth grow through consistent small moments of showing up.",
+        heading: "Confidence & Partner Connection",
+        body: "Reducing everyday stress and keeping communication supportive creates lasting physical and emotional resilience.",
         bullets: [
-          "Practice a 10-minute daily check-in about stress outside the relationship.",
-          "Express specific appreciation for small thoughtful actions every day.",
-          "Consider couples guidance proactively—not only as a last resort.",
+          "Replace rigid pressure with relaxed, unhurried connection.",
+          "Limit late-night screens and excess alcohol that disrupt recovery.",
+          "Explore curated men's health solutions with verified clinical guidance.",
         ],
       },
     ],
     faqs: [
       {
-        question: "Is arguing a sign that a relationship is failing?",
+        question: "What factors most influence daily energy and men's wellness?",
         answer:
-          "Not necessarily. Disagreements are normal when two people share a life; what predicts long-term strength is mutual respect and willingness to repair afterward.",
+          "Sleep quality, cardiovascular fitness, stress hormone balance, and hydration are the primary everyday drivers of vitality and confidence.",
       },
       {
-        question: "What can we do when we feel like roommates?",
+        question: "When should I consult a healthcare professional?",
         answer:
-          "Reintroduce novelty and dedicated one-on-one time without logistics talk—even a 30-minute evening walk or coffee date shifts energy.",
-      },
-      {
-        question: "When is couples counseling helpful?",
-        answer:
-          "Anytime you feel stuck repeating the same argument or want neutral communication tools before resentment builds.",
+          "If persistent fatigue, lowered stamina, or circulation changes last longer than a few weeks, a routine confidential medical checkup is always worthwhile.",
       },
     ],
   },
@@ -250,7 +246,67 @@ export const WELLNESS_TOPICS: WellnessTopic[] = [
   },
 ];
 
+export const RELATIONSHIP_BLOG_TOPIC: WellnessTopic = {
+  slug: "relationship-issues",
+  title: "Relationship Issues",
+  shortTagline:
+    "Strengthen communication, repair trust, and navigate rough patches with empathy.",
+  image: "/images/topic-relationship.jpg",
+  imageAlt:
+    "Couple sitting side by side looking at a golden sunset over calm ocean waves",
+  readTime: "6 min read",
+  summary:
+    "Every lasting relationship moves through seasons of distance, miscommunication, or external strain. Learning how to listen without defensiveness and repair after conflict turns friction into deeper understanding.",
+  keyTakeaways: [
+    "Healthy couples aren't conflict-free—they are skilled at repairing quickly after misunderstandings.",
+    "Speaking from personal feelings ('I feel...') keeps partners out of defensive cycles.",
+    "Small daily bids for attention matter more than rare grand gestures.",
+  ],
+  sections: [
+    {
+      heading: "Breaking Unhelpful Conflict Loops",
+      body: "When couples feel unheard, conversations quickly escalate into criticism or quiet withdrawal. Slowing the tempo helps both people feel safe enough to be honest.",
+      bullets: [
+        "Notice when heart rates spike and take a mutually agreed 20-minute reset break",
+        "Replace 'you always/never' generalizations with concrete, present-tense feelings",
+        "Listen to understand your partner's underlying need before crafting a rebuttal",
+      ],
+    },
+    {
+      heading: "Rebuilding Daily Emotional Connection",
+      body: "Trust and warmth grow through consistent small moments of showing up.",
+      bullets: [
+        "Practice a 10-minute daily check-in about stress outside the relationship.",
+        "Express specific appreciation for small thoughtful actions every day.",
+        "Consider couples guidance proactively—not only as a last resort.",
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is arguing a sign that a relationship is failing?",
+      answer:
+        "Not necessarily. Disagreements are normal when two people share a life; what predicts long-term strength is mutual respect and willingness to repair afterward.",
+    },
+    {
+      question: "What can we do when we feel like roommates?",
+      answer:
+        "Reintroduce novelty and dedicated one-on-one time without logistics talk—even a 30-minute evening walk or coffee date shifts energy.",
+    },
+    {
+      question: "When is couples counseling helpful?",
+      answer:
+        "Anytime you feel stuck repeating the same argument or want neutral communication tools before resentment builds.",
+    },
+  ],
+};
+
+export const ALL_TOPIC_PAGES: WellnessTopic[] = [
+  ...WELLNESS_TOPICS,
+  RELATIONSHIP_BLOG_TOPIC,
+];
+
 export function getTopicBySlug(slug: string): WellnessTopic | undefined {
-  return WELLNESS_TOPICS.find((topic) => topic.slug === slug);
+  return ALL_TOPIC_PAGES.find((topic) => topic.slug === slug);
 }
 

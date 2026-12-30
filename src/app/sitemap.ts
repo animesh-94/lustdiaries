@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
-import { getTopicHref, isExternalHref, WELLNESS_TOPICS } from "@/data/topics";
+import { ALL_TOPIC_PAGES, getTopicHref, isExternalHref } from "@/data/topics";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-11-16T00:00:00.000Z");
@@ -44,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  const internalTopicPages: MetadataRoute.Sitemap = WELLNESS_TOPICS.filter(
+  const internalTopicPages: MetadataRoute.Sitemap = ALL_TOPIC_PAGES.filter(
     (topic) => !isExternalHref(getTopicHref(topic.slug))
   ).map((topic) => ({
     url: `${SITE_URL}/topics/${topic.slug}`,

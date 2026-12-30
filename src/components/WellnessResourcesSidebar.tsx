@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { motion } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -18,9 +17,9 @@ interface SidebarResource {
 
 const SIDEBAR_RESOURCES: SidebarResource[] = [
   {
-    slug: "relationship-issues",
-    title: "Relationship Issues",
-    subtitle: "Build connection",
+    slug: "mens-health",
+    title: "Men's Health",
+    subtitle: "Build confidence",
     image: "/images/topic-relationship.jpg",
     alt: "Couple watching a golden sunset together by the ocean",
   },
@@ -82,7 +81,7 @@ export function WellnessResourcesSidebar({
             Wellness Resources
           </h2>
           <p className="mt-2.5 text-[0.9rem] leading-snug text-[#4E4458]">
-            Get helpful guidance on relationships, sleep, stress and pain relief.
+            Get helpful guidance on men&apos;s health, sleep, stress and pain relief.
           </p>
           {/* Curved lilac brush stroke below subtitle */}
           <svg
@@ -151,13 +150,13 @@ export function WellnessResourcesSidebar({
 
         {/* Full-width bottom CTA */}
         <div className="relative z-10 mt-5">
-          <Link
-            href="/#topics"
+          <a
+            href="https://staminexa.com/"
             className="cta-shimmer group flex w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#6F1E93] to-[#4A1166] px-5 py-3.5 text-[0.94rem] font-semibold text-white shadow-[0_12px_26px_-10px_rgba(93,23,126,0.55)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_32px_-10px_rgba(93,23,126,0.65)]"
           >
             <span>Visit Our Resources</span>
             <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-          </Link>
+          </a>
         </div>
       </div>
     </aside>
